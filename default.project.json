@@ -1,0 +1,77 @@
+{
+  "name": "Igra - Night Shift",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "PrototypeConfig": {
+        "$path": "src/shared/PrototypeConfig.luau"
+      },
+      "Combat": {
+        "$path": "src/shared/Combat.luau"
+      }
+    },
+    "ServerScriptService": {
+      "$path": "src/server"
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "$path": "src/client"
+      },
+      "StarterCharacterScripts": {
+        "$path": "src/character"
+      }
+    },
+    "Workspace": {
+      "$properties": {
+        "FallenPartsDestroyHeight": -40,
+        "StreamingEnabled": false
+      },
+      "Night Station": {
+        "$path": "assets/NightStation.rbxm"
+      }
+    },
+    "Lighting": {
+      "$properties": {
+        "ClockTime": 18.7,
+        "Brightness": 2.4,
+        "Ambient": [
+          0.39,
+          0.41,
+          0.51
+        ],
+        "OutdoorAmbient": [
+          0.48,
+          0.57,
+          0.68
+        ],
+        "FogColor": [
+          0.25,
+          0.38,
+          0.51
+        ],
+        "FogStart": 145,
+        "FogEnd": 410
+      },
+      "Glow": {
+        "$className": "BloomEffect",
+        "$properties": {
+          "Intensity": 0.22,
+          "Size": 22,
+          "Threshold": 1.1
+        }
+      },
+      "Grade": {
+        "$className": "ColorCorrectionEffect",
+        "$properties": {
+          "Contrast": 0.06,
+          "Saturation": 0.08
+        }
+      }
+    },
+    "StarterGui": {
+      "$properties": {
+        "ScreenOrientation": "LandscapeSensor"
+      }
+    }
+  }
+}

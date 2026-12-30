@@ -1,0 +1,1 @@
+-- Overrides Roblox's automatic regeneration. Recover at medkits and wave breaks.
